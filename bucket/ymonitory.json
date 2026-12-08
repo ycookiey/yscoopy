@@ -1,10 +1,10 @@
 {
-    "version": "1.1.1",
+    "version": "1.2.0",
     "description": "Always-on-top overlay that shows CPU and memory usage with graphs",
     "homepage": "https://github.com/ycookiey/yMonitory",
     "license": "MIT",
-    "url": "https://github.com/ycookiey/yMonitory/releases/download/v1.1.1/yMonitory.exe",
-    "hash": "5871b4679ffcd58711bdaf5b49276df7ffcca0888bc1c7672e6a97170966ede3",
+    "url": "https://github.com/ycookiey/yMonitory/releases/download/v1.2.0/yMonitory.exe",
+    "hash": "62665afd39fa7cbc886ef4dd1408e1b7d72459efaddf402ebddf129b8b87bccc",
     "bin": "yMonitory.exe",
     "shortcuts": [
         [
