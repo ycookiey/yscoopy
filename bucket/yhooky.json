@@ -1,15 +1,15 @@
 {
-    "version": "0.19.4",
+    "version": "0.19.5",
     "description": "One fast binary that runs Claude Code hooks: rules in TOML files plus built-in checks",
     "homepage": "https://github.com/ycookiey/yhooky",
     "license": "MIT|Apache-2.0",
     "notes": "The unidic folder holds a dictionary built from UniDic (The UniDic Consortium, BSD license; see unidic\\UNIDIC-BSD), read by the built-in check wago-verb-reminder. `yhooky notices` prints the licenses of code taken from other projects and of the crates yhooky is built from.",
     "url": [
-        "https://github.com/ycookiey/yhooky/releases/download/v0.19.4/yhooky.exe",
+        "https://github.com/ycookiey/yhooky/releases/download/v0.19.5/yhooky.exe",
         "https://github.com/ycookiey/yhooky/releases/download/unidic-wago-1/unidic-wago.7z"
     ],
     "hash": [
-        "e5898e3714f0a2732d3139050073f8e56dfbe3093a818f6930d8508bc4ef6ea5",
+        "e63e8eb55baf2702151346419f34485aa747bcb68cdc7fe14fc1a1558a2c3d83",
         "a21cbfe847bc642a43bf17a99a9a703c2dbe743e270363e8210ae0cc72ffa045"
     ],
     "extract_to": "unidic",
